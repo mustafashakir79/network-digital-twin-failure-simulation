@@ -1,0 +1,5 @@
+scenario,pair,predicted_reachability,predicted_path,predicted_ospf_metric,observed_reachability,observed_path,observed_ttl,evidence,observed_ospf_metric,prediction_match
+Baseline,PC1->PC3,REACHABLE,R1 -> R2,2,REACHABLE,R1 -> R2 (inferred),62,TTL 62; R1 route metric 2 via 10.0.12.2,2,Reachability matched
+S1: link R1-R2 down,PC1->PC3,REACHABLE,R1 -> R3 -> R2,3,REACHABLE,R1 -> R3 -> R2 (inferred),61,TTL 61; R1 route metric 3 via 10.0.13.2,3,Reachability matched
+S2: router R2 down,PC1->PC3,UNREACHABLE,-,-,UNREACHABLE,No working path to PC3,N/A,ICMP errors; no R1 route to LAN2 or default route,No route,Reachability matched
+S3: router R3 down,PC1->PC3,REACHABLE,R1 -> R2,2,NOT TESTED,NOT TESTED,N/A,Optional scenario was not performed,Not tested,Not tested

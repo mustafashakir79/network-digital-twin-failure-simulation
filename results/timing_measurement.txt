@@ -1,0 +1,90 @@
+# Network Digital Twin and Failure Simulation
+## Timing Measurements
+
+**Date:** 22 December 2026  
+**Source:** PC1 (192.168.10.10)  
+**Destination:** PC3 (192.168.20.10)  
+**Measurement tools:** Manual stopwatch and Wireshark
+
+---
+
+## Failure Scenario 1 – Link Failure
+
+**Failed component:** R1–R2 link
+
+### Timing Results
+
+- Manual stopwatch recovery time: 91.02 seconds
+- Wireshark observed reply gap: 89.91 seconds
+- Wireshark first failed request to recovery: 88.89 seconds
+- Difference between stopwatch and reply gap: 1.11 seconds
+
+### Network Results
+
+- Total packets sent: 100
+- Successful replies: 52
+- Total failed pings: 48
+- Consecutive failure timeouts: 44
+- Packet loss: 48%
+- TTL before failure: 62
+- TTL after recovery: 61
+- Normal latency: Approximately 61 ms
+- Recovered latency: Approximately 92 ms
+- Normal path: R1 → R2
+- Alternative path: R1 → R3 → R2
+- Automatic recovery: Successful
+- Digital twin prediction: Matched
+
+**Wireshark capture:** failure1_link/failure1_recovery_capture.pcapng
+
+---
+
+## Failure Scenario 2 – Router Failure
+
+**Failed component:** R2 router
+
+### Timing Results
+
+- Manual stopwatch detection time: 95.53 seconds
+- Wireshark last successful reply to first unreachable message: 99.76 seconds
+- Wireshark first failed request to first unreachable message: 98.75 seconds
+- Difference between stopwatch and first-failed-request measurement: 3.22 seconds
+- Automatic recovery time: N/A
+- Manual restoration time: Outside the scope of this experiment
+
+### Network Results
+
+- Total packets sent: 100
+- Successful replies: 7
+- Consecutive timeouts: 49
+- Destination Host Unreachable messages: 44
+- Total failed pings: 93
+- Packet loss: 93%
+- TTL before failure: 62
+- Destination after failure: Unreachable
+- Automatic recovery: Not possible while R2 is stopped
+- Digital twin prediction: Matched
+
+**Wireshark capture:** failure2_router/failure2_detection_capture.pcapng
+
+---
+
+## Measurement Method
+
+The stopwatch was used to measure the time from manually injecting the failure to observing recovery or a Destination Host Unreachable message.
+
+Wireshark was used to capture ICMP packets on the cable between R1 and Switch1. Packet timestamps provide supporting evidence for the observed interruption and failure detection times.
+
+## Measurement Limitations
+
+- Manual stopwatch readings may include human reaction delay.
+- Wireshark and stopwatch measurements use different starting events.
+- The exact reason for differences in timing was not verified.
+- Timing experiments were performed separately from the original failure experiments.
+- The digital twin predicts routing paths and reachability, not exact recovery times.
+
+## Conclusion
+
+During the link failure, OSPF successfully redirected traffic through R3. During the router failure, LAN2 became unreachable because R2 was its only gateway.
+
+Both experiments matched the digital twin predictions.

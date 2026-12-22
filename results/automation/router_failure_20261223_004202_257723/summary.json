@@ -1,0 +1,15 @@
+{
+    "scenario": "router_failure",
+    "packets_requested": 100,
+    "packets_recorded": 100,
+    "measurement_complete": true,
+    "failure_confirmed": true,
+    "successful": 10,
+    "timeouts": 41,
+    "unreachable": 49,
+    "failed_pings": 90,
+    "packet_loss_percent": 90.0,
+    "failure_requested_at_seconds": 13.93021139999837,
+    "recovery_time_seconds": null,
+    "detection_time_seconds": 79.6
+}

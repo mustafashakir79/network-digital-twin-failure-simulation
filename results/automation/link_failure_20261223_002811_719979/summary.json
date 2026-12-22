@@ -1,0 +1,15 @@
+{
+    "scenario": "link_failure",
+    "packets_requested": 100,
+    "packets_recorded": 100,
+    "measurement_complete": true,
+    "failure_confirmed": true,
+    "successful": 58,
+    "timeouts": 42,
+    "unreachable": 0,
+    "failed_pings": 42,
+    "packet_loss_percent": 42.0,
+    "failure_requested_at_seconds": 9.870451900000262,
+    "recovery_time_seconds": 85.698,
+    "detection_time_seconds": null
+}

@@ -1,0 +1,7 @@
+{
+  "gns3_host": "127.0.0.1",
+  "gns3_port": 3080,
+  "gns3_user": "",
+  "gns3_password": "",
+  "project_name": "class project"
+}

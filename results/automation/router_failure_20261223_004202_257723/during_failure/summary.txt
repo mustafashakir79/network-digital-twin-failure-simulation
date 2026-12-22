@@ -1,0 +1,3 @@
+R1: COLLECTED
+R2: STOPPED - CLI collection skipped.
+R3: COLLECTED

@@ -1,0 +1,47 @@
+# Failure Scenario 1 – Link Failure Timing
+
+**Date:** 22 December 2026
+
+**Failed link:** R1–R2
+
+**Source:** PC1 (192.168.10.10)
+
+**Destination:** PC3 (192.168.20.10)
+
+## Timing Measurements
+
+- Stopwatch recovery time: 91.02 seconds
+- Wireshark observed reply gap: 89.911463 seconds
+- First failed request to recovery: 88.894955 seconds
+- Difference between stopwatch and reply gap: 1.11 seconds
+
+## Ping Results
+
+- Total packets sent: 100
+- Successful replies reported by PC1: 52
+- Timeouts reported by PC1: 48
+- Overall packet loss reported by PC1: 48%
+- Consecutive timeouts during failure: 44
+- Last successful sequence before failure: 19
+- First successful sequence after recovery: 64
+- TTL before failure: 62
+- TTL after recovery: 61
+
+## Network Behaviour
+
+- Normal path: R1 → R2
+- Recovered path: R1 → R3 → R2
+- Normal latency: Approximately 61 ms
+- Recovered latency: Approximately 92 ms
+- Automatic recovery: Successful
+- Digital twin prediction: Matched observed behaviour
+
+## Wireshark Evidence
+
+Capture file: failure1_recovery_capture.pcapng
+
+## Conclusion
+
+After suspending the R1–R2 link, the network temporarily lost connectivity. OSPF automatically redirected traffic through R3. Wireshark recorded a reply gap of approximately 89.91 seconds, while the manual stopwatch recorded 91.02 seconds.
+
+These measurements were collected in a separate timing experiment. The exact cause of the recovery duration has not been verified.

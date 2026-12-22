@@ -1,0 +1,10 @@
+reference_name,gns3_node,networkx_node,role,emulated_as,router_id_or_ip
+R1,R1,R1,router,Cisco c7200 (Dynamips),1.1.1.1
+R2,R2,R2,router,Cisco c7200 (Dynamips),2.2.2.2
+R3,R3,R3,router,Cisco c7200 (Dynamips),3.3.3.3
+SW1,Switch1,SW1,switch,GNS3 Ethernet switch,-
+SW2,Switch2,SW2,switch,GNS3 Ethernet switch,-
+PC1,PC1,PC1,host,VPCS,192.168.10.10
+PC2,PC2,PC2,host,VPCS,192.168.10.11
+PC3,PC3,PC3,host,VPCS,192.168.20.10
+PC4,PC4,PC4,host,VPCS,192.168.20.11

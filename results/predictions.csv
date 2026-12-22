@@ -1,0 +1,9 @@
+scenario,pair,predicted_reachability,predicted_router_path,predicted_ospf_metric,predicted_trace_hops
+Baseline,PC1->PC3,REACHABLE,R1 -> R2,2,3
+Baseline,PC4->PC2,REACHABLE,R2 -> R1,2,3
+S1: link R1-R2 down,PC1->PC3,REACHABLE,R1 -> R3 -> R2,3,4
+S1: link R1-R2 down,PC4->PC2,REACHABLE,R2 -> R3 -> R1,3,4
+S2: router R2 down,PC1->PC3,UNREACHABLE,-,-,-
+S2: router R2 down,PC4->PC2,UNREACHABLE,-,-,-
+S3: router R3 down,PC1->PC3,REACHABLE,R1 -> R2,2,3
+S3: router R3 down,PC4->PC2,REACHABLE,R2 -> R1,2,3

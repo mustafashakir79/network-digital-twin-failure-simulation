@@ -1,0 +1,85 @@
+NETWORK DIGITAL TWIN AND FAILURE SIMULATION
+RESULTS COMPARISON
+
+Generated: 2026-12-23T01:37:21.365554
+
+1. AUTOMATED LINK FAILURE
+
+Packets sent: 100
+Successful replies: 58
+Failed pings: 42
+Packet loss: 42.0%
+Recovery time: 85.698 seconds
+
+2. AUTOMATED ROUTER FAILURE
+
+Packets sent: 100
+Successful replies: 10
+Failed pings: 90
+Packet loss: 90.0%
+Detection indicator time: 79.6 seconds
+Automatic recovery while R2 is stopped: No
+
+3. LATENCY COMPARISON
+
+Average normal latency: 66.901 ms
+Average recovered latency: 100.917 ms
+Latency increase: 50.85%
+
+Latency values were calculated from successful
+replies in the automated link failure experiment.
+
+4. DIGITAL TWIN VALIDATION
+
+Normal connectivity observed: True
+Link failure recovery observed: True
+Router failure unreachability observed: True
+
+Observed routing paths are supported by R1 next-hop
+entries, TTL and the known topology.
+
+Actual OSPF routing metrics were verified from R1 state files:
+Normal network: Metric 2 via 10.0.12.2
+Link failure: Metric 3 via 10.0.13.2
+Router failure: No route to 192.168.20.0/24
+
+Verified R1 OSPF settings:
+Hello interval: 10 seconds
+Dead interval: 40 seconds
+Wait interval: 40 seconds
+Retransmit interval: 5 seconds
+Router link cost: 1
+
+All three tested conditions matched the predicted
+reachability and OSPF metrics.
+
+5. LIMITATIONS
+
+Manual and automated measurements were collected
+during separate trials.
+
+Timing differences do not prove that automation
+makes OSPF faster.
+
+Python timestamps represent console observations,
+not exact packet-level OSPF convergence.
+
+The digital twin predicts reachability and routing
+paths, not exact recovery or detection times.
+
+R3 state collection was incomplete during some
+experimental stages due to console communication
+errors.
+
+The optional R3 failure scenario was not tested.
+
+Previously reported Wireshark timings are excluded
+from these graphs pending independent verification.
+
+6. AUTOMATED DATA SOURCES
+
+Link failure:
+link_failure_20261223_002811_719979
+
+Router failure:
+router_failure_20261223_004202_257723

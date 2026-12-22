@@ -1,0 +1,5 @@
+scenario,trial,packets_sent,successful,failed,packet_loss_percent,recovery_time_seconds,detection_time_seconds,measurement_method
+Link failure,Manual,100,52,48,48,91.02,N/A,Stopwatch
+Link failure,Automated,100,58,42,42.0,85.698,N/A,Python console timestamps
+Router failure,Manual,100,7,93,93,N/A,95.53,Stopwatch
+Router failure,Automated,100,10,90,90.0,N/A,79.6,Python console timestamps

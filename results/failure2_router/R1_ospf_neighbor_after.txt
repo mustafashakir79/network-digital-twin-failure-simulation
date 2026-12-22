@@ -1,0 +1,4 @@
+R1#show ip ospf neighbor
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+3.3.3.3           0   FULL/  -        00:00:33    10.0.13.2       FastEthernet1/1

@@ -1,0 +1,10 @@
+link,subnet,ospf_cost,port_a,port_b
+R1-R2,10.0.12.0/30,1,R1:f1/0,R2:f1/0
+R1-R3,10.0.13.0/30,1,R1:f1/1,R3:f0/0
+R1-SW1,L2 only,0,R1:f0/0,SW1:-
+R2-R3,10.0.23.0/30,1,R2:f1/1,R3:f0/1
+R2-SW2,L2 only,0,R2:f0/0,SW2:-
+SW1-PC1,L2 only,0,SW1:-,PC1:-
+SW1-PC2,L2 only,0,SW1:-,PC2:-
+SW2-PC3,L2 only,0,SW2:-,PC3:-
+SW2-PC4,L2 only,0,SW2:-,PC4:-

@@ -1,0 +1,6 @@
+PC1> trace 192.168.20.10
+trace to 192.168.20.10, 8 hops max, press Ctrl+C to stop
+ 1   192.168.10.1   15.650 ms  15.645 ms  15.713 ms
+ 2   10.0.12.2   45.687 ms  45.587 ms  45.592 ms
+ 3     *  *  *
+ 4   *192.168.20.10   60.618 ms (ICMP type:3, code:3, Destination port unreachable)

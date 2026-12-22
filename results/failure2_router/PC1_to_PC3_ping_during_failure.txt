@@ -1,0 +1,101 @@
+PC1> ping 192.168.20.10 -c 100
+84 bytes from 192.168.20.10 icmp_seq=1 ttl=62 time=135.726 ms
+84 bytes from 192.168.20.10 icmp_seq=2 ttl=62 time=61.252 ms
+84 bytes from 192.168.20.10 icmp_seq=3 ttl=62 time=60.765 ms
+84 bytes from 192.168.20.10 icmp_seq=4 ttl=62 time=61.205 ms
+84 bytes from 192.168.20.10 icmp_seq=5 ttl=62 time=61.061 ms
+84 bytes from 192.168.20.10 icmp_seq=6 ttl=62 time=62.836 ms
+84 bytes from 192.168.20.10 icmp_seq=7 ttl=62 time=61.636 ms
+192.168.20.10 icmp_seq=8 timeout
+192.168.20.10 icmp_seq=9 timeout
+192.168.20.10 icmp_seq=10 timeout
+192.168.20.10 icmp_seq=11 timeout
+192.168.20.10 icmp_seq=12 timeout
+192.168.20.10 icmp_seq=13 timeout
+192.168.20.10 icmp_seq=14 timeout
+192.168.20.10 icmp_seq=15 timeout
+192.168.20.10 icmp_seq=16 timeout
+192.168.20.10 icmp_seq=17 timeout
+192.168.20.10 icmp_seq=18 timeout
+192.168.20.10 icmp_seq=19 timeout
+192.168.20.10 icmp_seq=20 timeout
+192.168.20.10 icmp_seq=21 timeout
+192.168.20.10 icmp_seq=22 timeout
+192.168.20.10 icmp_seq=23 timeout
+192.168.20.10 icmp_seq=24 timeout
+192.168.20.10 icmp_seq=25 timeout
+192.168.20.10 icmp_seq=26 timeout
+192.168.20.10 icmp_seq=27 timeout
+192.168.20.10 icmp_seq=28 timeout
+192.168.20.10 icmp_seq=29 timeout
+192.168.20.10 icmp_seq=30 timeout
+192.168.20.10 icmp_seq=31 timeout
+192.168.20.10 icmp_seq=32 timeout
+192.168.20.10 icmp_seq=33 timeout
+192.168.20.10 icmp_seq=34 timeout
+192.168.20.10 icmp_seq=35 timeout
+192.168.20.10 icmp_seq=36 timeout
+192.168.20.10 icmp_seq=37 timeout
+192.168.20.10 icmp_seq=38 timeout
+192.168.20.10 icmp_seq=39 timeout
+192.168.20.10 icmp_seq=40 timeout
+192.168.20.10 icmp_seq=41 timeout
+192.168.20.10 icmp_seq=42 timeout
+192.168.20.10 icmp_seq=43 timeout
+192.168.20.10 icmp_seq=44 timeout
+192.168.20.10 icmp_seq=45 timeout
+192.168.20.10 icmp_seq=46 timeout
+192.168.20.10 icmp_seq=47 timeout
+192.168.20.10 icmp_seq=48 timeout
+192.168.20.10 icmp_seq=49 timeout
+192.168.20.10 icmp_seq=50 timeout
+192.168.20.10 icmp_seq=51 timeout
+192.168.20.10 icmp_seq=52 timeout
+192.168.20.10 icmp_seq=53 timeout
+192.168.20.10 icmp_seq=54 timeout
+192.168.20.10 icmp_seq=55 timeout
+192.168.20.10 icmp_seq=56 timeout
+*192.168.10.1 icmp_seq=57 ttl=255 time=61.374 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=58 ttl=255 time=16.091 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=59 ttl=255 time=16.193 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=60 ttl=255 time=15.953 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=61 ttl=255 time=16.051 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=62 ttl=255 time=15.738 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=63 ttl=255 time=16.252 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=64 ttl=255 time=15.694 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=65 ttl=255 time=15.700 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=66 ttl=255 time=15.968 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=67 ttl=255 time=15.620 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=68 ttl=255 time=16.027 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=69 ttl=255 time=16.209 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=70 ttl=255 time=15.973 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=71 ttl=255 time=16.388 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=72 ttl=255 time=16.248 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=73 ttl=255 time=15.380 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=74 ttl=255 time=16.598 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=75 ttl=255 time=15.847 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=76 ttl=255 time=16.268 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=77 ttl=255 time=15.483 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=78 ttl=255 time=16.170 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=79 ttl=255 time=17.780 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=80 ttl=255 time=9.584 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=81 ttl=255 time=9.602 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=82 ttl=255 time=17.713 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=83 ttl=255 time=16.858 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=84 ttl=255 time=16.641 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=85 ttl=255 time=9.167 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=86 ttl=255 time=16.676 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=87 ttl=255 time=8.770 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=88 ttl=255 time=16.669 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=89 ttl=255 time=17.132 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=90 ttl=255 time=16.951 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=91 ttl=255 time=17.534 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=92 ttl=255 time=16.469 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=93 ttl=255 time=16.543 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=94 ttl=255 time=17.062 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=95 ttl=255 time=16.677 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=96 ttl=255 time=16.909 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=97 ttl=255 time=16.859 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=98 ttl=255 time=16.835 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=99 ttl=255 time=16.811 ms (ICMP type:3, code:1, Destination host unreachable)
+*192.168.10.1 icmp_seq=100 ttl=255 time=16.781 ms (ICMP type:3, code:1, Destination host unreachable)
